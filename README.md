@@ -4,6 +4,11 @@ Backend developer at CMKL in Bangkok. I build APIs, and the AI features that sit
 
 ## Projects
 
+### Argus AI: airport security cameras
+Watches existing CCTV and alerts staff to unattended bags, weapons, falls, fights and people entering restricted areas. An operator checks each alert before a team is sent. Built as a working demo for SKY ICT's Innovation Spark 2026, using simulated passenger data. The code is private.
+
+`Python` `YOLOv8` `ByteTrack` `OpenCV` `FastAPI`
+
 ### [MayWin](https://github.com/Tuey319/MayWin-Core-Backend): nurse scheduling
 Builds fair hospital shift schedules from nurses' availability, preferences and coverage rules. A NestJS API runs a Python OR-Tools optimizer, with optional job orchestration on AWS.
 
@@ -28,8 +33,8 @@ A fine-tuned RoBERTa model that recognises 13 types of logical fallacy. It score
 
 **Backend:** TypeScript, NestJS, Express, Python, FastAPI<br>
 **Data:** PostgreSQL, Prisma, TypeORM, ChromaDB<br>
-**AI:** RAG, LLM agents, fine-tuning, OR-Tools<br>
+**AI:** computer vision, RAG, LLM agents, fine-tuning, OR-Tools<br>
 **Frontend and mobile:** Next.js, React Native<br>
 **Infrastructure:** Docker, AWS, Terraform
 
-MayWin, AssetWitness and the AIA+ app are team projects. Each repository lists everyone who contributed.
+Argus AI, MayWin, AssetWitness and the AIA+ app are team projects. The public repositories list everyone who contributed.
