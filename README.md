@@ -4,7 +4,7 @@ Backend developer at CMKL in Bangkok. I build APIs, and the AI features that sit
 
 ## Projects
 
-### Argus AI: airport security cameras
+### [Argus AI](https://github.com/Tuey319/Argus): airport security cameras
 Watches existing CCTV and alerts staff to unattended bags, weapons, falls, fights and people entering restricted areas. An operator checks each alert before a team is sent. Built as a working demo for SKY ICT's Innovation Spark 2026, using simulated passenger data. The code is private.
 
 `Python` `YOLOv8` `ByteTrack` `OpenCV` `FastAPI`
