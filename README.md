@@ -1,0 +1,35 @@
+# Hi, I'm Tuey 👋
+
+Backend developer at CMKL in Bangkok. I build APIs, and the AI features that sit behind them.
+
+## Projects
+
+### [MayWin](https://github.com/Tuey319/MayWin-Core-Backend): nurse scheduling
+Builds fair hospital shift schedules from nurses' availability, preferences and coverage rules. A NestJS API runs a Python OR-Tools optimizer, with optional job orchestration on AWS.
+
+`TypeScript` `NestJS` `PostgreSQL` `Python` `OR-Tools` `AWS`
+
+### [AssetWitness](https://github.com/Tuey319/AssetWitness): property handover checks
+Compares before and after photos of a space with its agreement, decides who is responsible for each item, and writes the Thai handover documents. Four AI agents work in sequence. It grew out of RoomWitness, a team project for the BDI Bangkok Hackathon 2026.
+
+`Next.js` `Express` `FastAPI` `ChromaDB` `PostgreSQL`
+
+### [AIA+ app redesign](https://github.com/Tuey319/aia-aix): insurance app and call prediction
+A mobile app redesign, with a model that predicts why customers are likely to call so they can be contacted first.
+
+`React Native` `Expo` `TypeScript` `Python`
+
+### [Fallacy Hunter](https://github.com/Tuey319/fallacy-hunter): logical fallacy detection
+A fine-tuned RoBERTa model that recognises 13 types of logical fallacy. It scores 72.8% accuracy and 0.744 macro F1 on 1,067 held-out examples.
+
+`Python` `Transformers` `RoBERTa`
+
+## What I work with
+
+**Backend:** TypeScript, NestJS, Express, Python, FastAPI<br>
+**Data:** PostgreSQL, Prisma, TypeORM, ChromaDB<br>
+**AI:** RAG, LLM agents, fine-tuning, OR-Tools<br>
+**Frontend and mobile:** Next.js, React Native<br>
+**Infrastructure:** Docker, AWS, Terraform
+
+MayWin, AssetWitness and the AIA+ app are team projects. Each repository lists everyone who contributed.
