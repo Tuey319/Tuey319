@@ -19,6 +19,11 @@ Builds fair hospital shift schedules from nurses' availability, preferences and 
 
 `TypeScript` `NestJS` `PostgreSQL` `Python` `OR-Tools` `AWS`
 
+### [Tenant Pulse](https://github.com/Tuey319/Tenant-Pulse): looking after shops in a leased building
+Helps a property team spot shops that may be struggling and keep a record of each step taken to help. When a shop leaves, it tracks the inspection, repairs and deposit, and AI compares move-in and move-out photos for staff to confirm. A demo with sample shops, in Thai and English; the code is private.
+
+`Next.js` `Express` `PostgreSQL` `FastAPI` `Qwen2.5-VL`
+
 ### [AssetWitness](https://github.com/Tuey319/AssetWitness): property handover checks
 Compares before and after photos of a space with its agreement, decides who is responsible for each item, and writes the Thai handover documents. Four AI agents work in sequence. It grew out of RoomWitness, a team project for the BDI Bangkok Hackathon 2026.
 
@@ -42,4 +47,4 @@ A fine-tuned RoBERTa model that recognises 13 types of logical fallacy. It score
 **Frontend and mobile:** Next.js, React Native<br>
 **Infrastructure:** Docker, AWS, Terraform
 
-Argus AI, MayWin, AssetWitness and the AIA+ app are team projects. The public repositories list everyone who contributed.
+Argus AI, MayWin, Tenant Pulse, AssetWitness and the AIA+ app are team projects. The public repositories list everyone who contributed.
