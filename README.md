@@ -9,6 +9,11 @@ Watches existing CCTV and alerts staff to unattended bags, weapons, falls, fight
 
 `Python` `YOLOv8` `ByteTrack` `OpenCV` `FastAPI`
 
+### [GeoSurvey AI Workbench](https://github.com/Tuey319/geosurvey-ai-workbench): tools for geological survey teams
+Helps survey staff in Japan pull data from measurement certificates, build site photo albums, research the rules for an address and mark up land parcels. It shows the evidence behind its results and leaves the decisions to staff. A joint research project; the code is private.
+
+`Python` `FastAPI` `PostgreSQL` `React` `TypeScript` `OCR`
+
 ### [MayWin](https://github.com/Tuey319/MayWin-Core-Backend): nurse scheduling
 Builds fair hospital shift schedules from nurses' availability, preferences and coverage rules. A NestJS API runs a Python OR-Tools optimizer, with optional job orchestration on AWS.
 
